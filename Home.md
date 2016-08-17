@@ -8,7 +8,8 @@ Liam McNamara (7657137)
 
 Description of game:
 
-* Story: You are the commander of a group of ships, you have lost radar but must still engage wit hthe enemy blind. The enemy could be anywhere?
-* Target platform is PC.
+* Story: You are the commander of a group of ships, you have lost radar but must still engage with the enemy blind. The enemy could be anywhere in this deep, intricate video game adaptation of the hit romantic comedy _The Hunt for Red October_.
+* Target platform is PC, but a Sega Dreamcast release is one of kickstarter stretch goals (pls send dosh).
 * Visual style is 2D pixelated (8-bit).
-* Eerily silence punctured by loud gun shots and explosions.
+* Open world cooperative multiplayer survival roguelike with a crafting system.
+* Eerily silence punctured by loud gun shots and explosions, soundtrack inspired by John Cage and Peter Brotzmann.
