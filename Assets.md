@@ -27,3 +27,18 @@ Absolutely **NO** anime allowed. Any addition of anime will result in the police
 - Dead Harambe
 
 
+## Audio Clips
+###Music
+- Loading Music
+- Menu Music
+- Intense in-game Music
+- Harambe Tribute Song
+
+### Sound Clips
+- Menu Clicking Sound
+- Victory Sound
+- Defeat Sound
+- Hit Sound
+- Miss Sound
+
+
