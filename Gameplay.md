@@ -27,3 +27,9 @@ each player gets 2 boards, One for their fleet and one used to record their move
 
 simples yeah?!
 
+![](https://github.com/LitchLordZ/Battleship/blob/master/images/Fllet.PNG)
+![](https://github.com/LitchLordZ/Battleship/blob/master/images/Setup.PNG)
+![](https://github.com/LitchLordZ/Battleship/blob/master/images/call.PNG)
+![](https://github.com/LitchLordZ/Battleship/blob/master/images/example.PNG)
+![](https://github.com/LitchLordZ/Battleship/blob/master/images/hit.PNG)
+
