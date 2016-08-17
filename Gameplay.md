@@ -1,7 +1,7 @@
 _Describe the mechanic or rules of the game. For example, what is the result of a_
 _player move, what is a legal move, and so on._
 
-Battleship artifacts:
+# Battleship artifacts:
 The game typically involves the following artifacts:
 
 
@@ -13,6 +13,8 @@ The game typically involves the following artifacts:
 |1|Destroyer|3||
 |1|Patrol boat|3||
 |Many| Peg pieces|N/A||
+
+# Gameplay
 
 each player gets 2 boards, One for their fleet and one used to record their moves.
 
