@@ -17,6 +17,7 @@ The game typically involves the following artifacts:
 # Gameplay
 
 each player gets 2 boards, One for their fleet and one used to record their moves.
+
 1. The ship fleet are placed by each player onto their mission board at the beginning of the game
 2. the players then choose who goes first
 3. by reading out a grid coordernance each player takes a shot. a shot has two outcomes; HIT or MISS. If the outcome is a hit then the owners ship places a red peg on their fleet board at that co-ordnance and the attacker places a red on their mission board at that cor-ordinance. The opposite for a miss.
