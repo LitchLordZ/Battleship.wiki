@@ -9,6 +9,8 @@ Liam McNamara (7657137)
 
 Ben Emonson (7693850)
 
+Royston Bout (7663864)
+
 ## Description of game:
 
 * Story: You are the commander of a group of ships, you have lost radar but must still engage with the enemy blind. The enemy could be anywhere in this deep, intricate video game adaptation of the hit romantic comedy _The Hunt for Red October_.
