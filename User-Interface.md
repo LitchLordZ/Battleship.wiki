@@ -6,6 +6,6 @@
 
 * Gameplay screen: The Gameplay screen displays all of the prudent information the player needs during gameplay. The screen consists of a signle windows with several images displaying where the players ships are and paths of where each ship is firing. Upon endgame the endgame message will be displayed here before moving too the Credits screen. The player will be able to click and change where their ships will fire at the end of the run. The end turn button is also here.</br>
 
-![Naval Battle](./images/NavalBattle2.png)
+![Naval Battle(https://github.com/LitchLordZ/Battleship/blob/master/images/NavalBattle1.png)
 
 * Credits: The Credits page is a single window which displays the credits for the game before returning to the Main Menu.</br>
