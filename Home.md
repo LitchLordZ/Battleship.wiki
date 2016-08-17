@@ -4,4 +4,4 @@ A very short description of the story, target platform, visual style and audio s
 
 Jed Sharman (7657226)
 
-Description of 
+Description of game details:
