@@ -1,1 +1,1 @@
-Infinite
+Infinite Battleships
