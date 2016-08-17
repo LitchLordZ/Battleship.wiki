@@ -2,6 +2,7 @@
 
 A very short description of the story, target platform, visual style and audio style.
 
+## Team Members:
 Jed Sharman (7657226)
 
 Liam McNamara (7657137)
